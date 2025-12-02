@@ -1,7 +1,7 @@
 [tool.poetry]
 name = "homework3"
 version = "0.1.0"
-description = "website"
+description = "website "
 authors = ["taifyn <Taifyn932802@gmail.com>"]
 readme = "README.md"
 
